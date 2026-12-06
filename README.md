@@ -1,5 +1,7 @@
 # Ex04 Time Table
-# Date: 6/12/26
+# Date: 06/12/26
+NAME : MONISHKUMAR V
+REG NO : 212223040116
 # AIM
 To write a html webpage page to display your slot timetable.
 
