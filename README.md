@@ -91,7 +91,8 @@ table.subjects td.name{text-align:left}
 ```
 # OUTPUT
 ![alt text](<Screenshot 2026-12-06 151429.png>)
-![alt text](<Screenshot 2026-12-06 151350.png>)
+<img width="1690" height="931" alt="Monishkumar V Slot Timetable" src="https://github.com/user-attachments/assets/ce1228e7-06a4-4687-8883-ce169a77abea" />
+
 
 # RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
